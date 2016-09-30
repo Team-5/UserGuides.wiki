@@ -28,5 +28,12 @@
 
 * Commands to push an existing repository from the command line.
 
-          git remote add origin https://github.com/[Username]/[Name of repository].git
+          git remote add origin https://github.com/[Your Username]/[Name of repository].git
           git push -u origin master
+
+* Commands to change the URL of a cloned / downloaded repository.
+
+          git remote -v (This will show you the current URL destination)
+          git remote set-url origin https://github.com/[Your Username]/[Name of Repository].git
+          
+          This should change the cloned repository's URL to your repository's URL. You can use git remote -v again to check.
