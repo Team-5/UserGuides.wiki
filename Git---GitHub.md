@@ -36,4 +36,7 @@
           git remote -v (This will show you the current URL destination)
           git remote set-url origin https://github.com/[Your Username]/[Name of Repository].git
           
-          This should change the cloned repository's URL to your repository's URL. You can use git remote -v again to check.
+          This should change the cloned repository's URL to your repository's URL. 
+          You can use git remote -v again to check.
+
+          git push -u origin master (This will push the repository to the new URL on github).
