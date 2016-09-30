@@ -5,6 +5,7 @@
 ***To create a new repository:*** *Click the 'Create new...' button (looks like a '+' sign) and select 'New Repository.'*
 
 * Step 1: Creating the repository
+
           1. Add a repository name. Try to keep it relatively short and memorable.
 
           2. Optional: Add a description of the repository.
