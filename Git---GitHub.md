@@ -26,6 +26,8 @@
 
           4. Either copy the HTTPS URL for the repository, or click the "Download ZIP" button.
 
+###Adding or changing repositories and pushing them to github.
+
 * Commands to push an existing repository from the command line.
 
           git remote add origin https://github.com/[Your Username]/[Name of repository].git
