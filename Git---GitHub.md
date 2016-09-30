@@ -2,9 +2,9 @@
 #####Select the Sign In button on the GitHub Home page.
 #####Enter your Username / Email Address and Password.
 
-***To create a new repository:*** *Click the 'Create new...' button (looks like a '+' sign) and select 'New Repository.'*
+***To begin creating a new repository:*** *Click the 'Create new...' button (looks like a '+' sign at the top left side of the page) and select 'New Repository.'*
 
-* Step 1: Creating the repository
+* Creating the repository
 
           1. Add a repository name. Try to keep it relatively short and memorable.
 
@@ -15,3 +15,14 @@
           4. Decide whether to initialize a README or not. You can skip this step it you are importing an existing repository.
 
           5. Click the green 'Create repository' button.
+
+* Cloning a repository
+
+          1. Navigate to the repository you want to clone / download by going to "https://github.com/[Repository Owner's username]/[Name of Repository].
+
+          2. Make sure you are on the "<>Code" tab for the repository.
+
+          3. Click the green "Clone or download" button on the left side of the page.
+
+          4. Either copy the HTTPS URL for the repository, or click the "Download ZIP" button.
+
