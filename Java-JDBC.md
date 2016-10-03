@@ -27,7 +27,7 @@
 
           4. UPDATE —  changes an existing value in a column or group of columns in a table.
 
-***Common SQL Commands*** *Data Definitition Language (DML)*
+***Additional Common SQL Commands*** *Data Definition Language (DML)*
 
           1. CREATE TABLE —  creates a table with the column names the user provides. The user also needs to specify a type for the data in each column. Data types vary from one RDBMS to another, so a user might need to use metadata to establish the data types used by a particular database. CREATE TABLE is normally used less often than the data manipulation commands because a table is created only once, whereas adding or deleting rows or changing individual values generally occurs more frequently.
 
