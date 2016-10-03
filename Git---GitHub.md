@@ -26,7 +26,7 @@
 
           4. Either copy the HTTPS URL for the repository, or click the "Download ZIP" button.
 
-###Adding or changing repositories and pushing them to github.
+###Adding or changing repositories and pushing them to GitHub.
 
 * Commands to push an existing repository from the command line.
 
@@ -42,3 +42,7 @@
           You can use git remote -v again to check.
 
           git push -u origin master (This will push the repository to the new URL on github).
+
+###Notes About GitHub.
+
+* GitHub uses a unique version of the Markdown text language.
