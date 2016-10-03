@@ -43,7 +43,7 @@
 
           git push -u origin master (This will push the repository to the new URL on github).
 
-* Deleting an existing repository.
+###Deleting an existing repository.
 
           1. Navigate into the repository that you want to delete.
 
