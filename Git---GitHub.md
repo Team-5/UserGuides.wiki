@@ -45,6 +45,7 @@
 
 ###Deleting an existing repository.
 
+***Note:*** *This action cannot be undone.*
           1. Navigate into the repository that you want to delete.
 
           2. Click the 'settings' tab and scroll all the way down to the 'danger zone.'
