@@ -43,6 +43,12 @@
 
           git push -u origin master (This will push the repository to the new URL on github).
 
-###Notes About GitHub.
+* Deleting an existing repository.
 
-* GitHub uses a unique version of the Markdown text language.
+          1. Navigate into the repository that you want to delete.
+
+          2. Click the 'settings' tab and scroll all the way down to the 'danger zone.'
+
+          3. Click the 'Delete this repository,' enter the name of the repository.
+
+          4. Now you can confirm that you understand the consequences of deleting the repository and it will then be deleted.
