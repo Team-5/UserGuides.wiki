@@ -1,10 +1,10 @@
 # Linux Commands Guide
 Login by entering your username and password which will not appear when typed
-## Logout Command
+<## Logout Command
 Logout
 ## Change Password
 passwd
 ## List of all your files
 ls
 ## Long List of all your files
-ls -la
+ls -la>
