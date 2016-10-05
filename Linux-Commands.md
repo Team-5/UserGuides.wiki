@@ -21,9 +21,9 @@
 `mv`
 ##Copy files
 `cp`
- ##Delete files
+##Delete files
 `rm`
- ##Create directories
+##Create directories
 `mkdir`
 ##Remove directories
 `rmdir `
