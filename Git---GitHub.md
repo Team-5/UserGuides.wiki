@@ -37,10 +37,10 @@
           3. Follow the setup guide to choose the destination folder, components, 
           State Menu shortcut, PATH environment, terminal emulator, and extra options.
 
-          4.NOTE: It is recommended that preset options be chosen unless you are aware 
+          NOTE: It is recommended that preset options be chosen unless you are aware 
           of the implications of each option.
 
-          5. Click 'Install' and wait got the program to be set up.
+          4. Click 'Install' and wait got the program to be set up.
 
 ###Adding or changing repositories and pushing them to GitHub.
 
