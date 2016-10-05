@@ -46,7 +46,7 @@
 
 *Make sure you have downloaded git and navigate to your project directory before using these commands.*
 
-* Commands to push an existing repository from the command line.
+* Commands to create and push a repository from the command line.
 
           git config --global user.name "[Your Name]"
           git config --global user.email "[YourEmail]@[YourEmail.com]"
@@ -56,6 +56,22 @@
           git commit -m "[Describe your comments or changes]"
           git remote add origin https://github.com/[Your Username]/[Name of Repository].git
           git push -u origin master 
+
+* Commands to push an existing repository from the command line.
+
+          git remote add origin https://github.com/[Your Username]/[Name of Repository].git
+          git push -u origin master
+
+* Commands to add changes to a repository and commit them from the Command Line.
+
+          git add [FileName] (Stage all changes in FileName for the next commit.)
+
+          git add [DirectoryName] (Stage all changes in DirectoryName for the next commit.)
+
+          git add -p (This is an interactive staging session that lets you choose portions 
+          of a file to add to the next commit. This will present you with a chunk of changes 
+          and prompt you for a command. Use y to stage the chunk, n to ignore the chunk, s to 
+          split it into smaller chunks, e to manually edit the chunk, and q to exit.
 
 * Commands to change the URL of a cloned / downloaded repository.
 
