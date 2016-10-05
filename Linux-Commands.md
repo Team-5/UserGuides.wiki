@@ -69,96 +69,96 @@
 `tee`
   ## Sort input files/streams
 `sort`
-  ## Display matching results
+ ## Display matching results
 `grep`
-  ## Display directory tree
+ ## Display directory tree
 `tree`
- ## Display files one page at a time
+## Display files one page at a time
 `more`
- ## Display files one page at a time
+## Display files one page at a time
 `less`
- ## Count words/lines/letters
+## Count words/lines/letters
 `wc`
-  ## Display files
+## Display files
 `cat`
-  ## Display compressed files
+## Display compressed files
 `zcat`
-  ## Show differences between files
+## Show differences between files
 `diff`
-  ## Display printable characters
+## Display printable characters
 `strings`
-  ## Text editing utility
+## Text editing utility
 `sed`
- ## Text processing utility
+## Text processing utility
 `awk`
-  ## Convert DOS files to Unix
+## Convert DOS files to Unix
 `dos2unix`
-  ## Convert Unix files to DOS
+## Convert Unix files to DOS
 `unix2dos`
 ## Editors
- ## Simple text editor
+## Simple text editor
 `nano`
- ## Advanced text editor
+## Advanced text editor
 `vi`
- ## Ultimate text editor
+## Ultimate text editor
 `emacs`
 # Other Utilities
- ## Clear terminal screen
+## Clear terminal screen
 `clear`
- ## Display the date
+## Display the date
 `date`
- ## Display a calendar
+## Display a calendar
 `cal`
- ## Monitor a command
+## Monitor a command
 `watch`
- ## Display environment variables
+## Display environment variables
 `env`
- ## Display command history
+## Display command history
 `history`
- ## Logout of the shell
+## Logout of the shell
 `logout`
- ## Exit the shell
+## Exit the shell
 `exit`
 # Users and Groups
- ## Switch user
+## Switch user
 `su`
- ## Run a program as another user
+## Run a program as another user
 `sudo`
- ## Display user identity
+## Display user identity
 `id`
- ## Display user limits
+## Display user limits
 `ulimit`
- ## Display who is logged in
+## Display who is logged in
 `who`
- ## Display what users are doing
+## Display what users are doing
 `w`
- ## Display active user accounts
+## Display active user accounts
 `users`
 ## Display last user logins
 `last`
- ## Display all user’s last login
+## Display all user’s last login
 `lastlog`
- ## Send a message to all users
+## Send a message to all users
 `wall`
- ## Display current user id
+## Display current user id
 `whoami`
- ## Display information about a user
+## Display information about a user
 `finger`
- ## Change file/directory ownership
+## Change file/directory ownership
 `chown`
  ## Change file/directory group
 `chgrp`
 ## Change file/directory permissions
 `chmod`
- ## Display or set umask settings
+## Display or set umask settings
 `umask`
- ## Set/change password
+## Set/change password
 `passwd`
- ## Create user accounts
+## Create user accounts
 `useradd`
- ## Delete user accounts
+## Delete user accounts
 `userdel`
- ## Modify user accounts
+## Modify user accounts
 `usermod`
 groupadd ## Create group accounts
 ``
