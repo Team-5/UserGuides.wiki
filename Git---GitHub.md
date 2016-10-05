@@ -28,7 +28,15 @@
 
 ###Downloading git.
 
-***NOTE:*** *If you want to be able to use git bash on your own computer's command line, download git from [https://git-scm.com](https://git-scm.com).*
+          1. Download git from [https://git-scm.com](https://git-scm.com).
+
+          2. Run the '.exe' file once it is downloaded.
+
+          3. Follow the setup guide to choose the destination folder, components, State Menu shortcut, PATH environment, terminal emulator, and extra options.
+
+          4.***NOTE:*** It is recommended that preset options be chosen unless you are aware of the implications of each option.
+
+          5. Click 'Install' and wait got the program to be set up.
 
 ###Adding or changing repositories and pushing them to GitHub.
 
