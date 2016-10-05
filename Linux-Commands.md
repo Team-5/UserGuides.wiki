@@ -26,12 +26,12 @@
 ##Create directories
 `mkdir`
 ##Remove directories
-`rmdir `
- ##Search for files (slow)
+`rmdir`
+##Search for files (slow)
 `find`
- ##Search for files (faster)
+##Search for files (faster)
 `locate`
- ## Display binary file location
+## Display binary file location
 `whereis`
 ## Display binary file location
 `which`
