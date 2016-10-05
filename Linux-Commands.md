@@ -1,5 +1,5 @@
 # Linux Commands Guide
-    Login by entering your username and password which will not appear when typed
+`Login by entering your username and password which will not appear when type`
 ## Logout Command
 Logout
 ## Change Password
