@@ -49,29 +49,29 @@
 `lsof`
 ## Calculate checksum
 `cksum`
- ## Calculate md5sum
+## Calculate md5sum
 `md5sum `
-  ## Create a link
+## Create a link
 `ln`
-  ## Display/edit command aliases
+## Display/edit command aliases
 `alias`
-  ## Compress files
+## Compress files
 `gzip`
-  ## Uncompress files
+## Uncompress files
 `gunzip`
-  ## Securely delete files
+## Securely delete files
 `shred`
-  ## Display the head of a file
+## Display the head of a file
 `head`
-  ## Display the tail of a file
+## Display the tail of a file
 `tail`
-  ## Display and redirect output
+## Display and redirect output
 `tee`
-  ## Sort input files/streams
+## Sort input files/streams
 `sort`
- ## Display matching results
+## Display matching results
 `grep`
- ## Display directory tree
+## Display directory tree
 `tree`
 ## Display files one page at a time
 `more`
