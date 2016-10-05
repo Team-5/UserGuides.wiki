@@ -17,19 +17,19 @@
 `man`
 ##Displays manual descriptions
 `whatis`
-## Move files
+##Move files
 `mv`
-## Copy files
+##Copy files
 `cp`
- ## Delete files
+ ##Delete files
 `rm`
- ## Create directories
+ ##Create directories
 `mkdir`
-## Remove directories
+##Remove directories
 `rmdir `
- ## Search for files (slow)
+ ##Search for files (slow)
 `find`
- ## Search for files (faster)
+ ##Search for files (faster)
 `locate`
  ## Display binary file location
 `whereis`
