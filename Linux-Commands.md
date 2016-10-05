@@ -7,7 +7,7 @@
 ## List of all your files
 `ls`
 ## Long List of all your files
-``ls -la
+`ls -la`
 ## Creating a directory For example named year1
 `mkdir year1`
 ## Changing directory
