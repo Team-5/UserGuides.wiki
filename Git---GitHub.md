@@ -44,13 +44,13 @@
 
 *Make sure you navigate to your project directory before using these commands.*
 
-          git config --global user.name "Your Name Here"
-          git config --global user.email "your_email@youremail.com"
-          touch README.md
-          git init
+          git config --global user.name "[Your Name]"
+          git config --global user.email "[YourEmail]@[YourEmail.com]"
+          touch README.md (This will create a README.md file)
+          git init (This will initial the repository)
           git add README.md
-          git commit -m "first commit"
-          git remote add origin https://github.com/gitusername/reposname.git
+          git commit -m "[Describe your comments or changes]"
+          git remote add origin https://github.com/[Your Username]/[Name of Repository].git
           git push -u origin master 
 
 * Commands to change the URL of a cloned / downloaded repository.
