@@ -1,7 +1,7 @@
 # Linux Commands Guide
-> Login by entering your username and password which will not appear when typed
-> ## Logout Command
-> Logout
+    Login by entering your username and password which will not appear when typed
+## Logout Command
+Logout
 ## Change Password
 passwd
 ## List of all your files
