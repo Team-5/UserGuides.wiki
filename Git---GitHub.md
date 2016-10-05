@@ -49,17 +49,25 @@
 * Commands to create and push a repository from the command line.
 
           git config --global user.name "[Your Name]"
+
           git config --global user.email "[YourEmail]@[YourEmail.com]"
+
           touch README.md (This will create a README.md file)
+
           git init (This will initial the repository)
+
           git add README.md
+
           git commit -m "[Describe your comments or changes]"
+
           git remote add origin https://github.com/[Your Username]/[Name of Repository].git
+
           git push -u origin master 
 
 * Commands to push an existing repository from the command line.
 
           git remote add origin https://github.com/[Your Username]/[Name of Repository].git
+
           git push -u origin master
 
 * Commands to add changes to a repository and commit them from the Command Line.
@@ -70,12 +78,14 @@
 
           git add -p (This is an interactive staging session that lets you choose portions 
           of a file to add to the next commit. This will present you with a chunk of changes 
-          and prompt you for a command. Use y to stage the chunk, n to ignore the chunk, s to 
-          split it into smaller chunks, e to manually edit the chunk, and q to exit.
+          and prompt you for a command. Use 'y' to stage the chunk, 'n' to ignore the chunk,
+          's' to split it into smaller chunks, 'e' to manually edit the chunk, 
+          and 'q' to exit.
 
 * Commands to change the URL of a cloned / downloaded repository.
 
           git remote -v (This will show you the current URL destination)
+
           git remote set-url origin https://github.com/[Your Username]/[Name of Repository].git
           
           This should change the cloned repository's URL to your repository's URL. 
