@@ -1,5 +1,5 @@
 #Git / GitHub User Guide
-#####Select the Sign In button on the GitHub Home page.
+#####Select the 'Sign In' button on the GitHub Home page.
 #####Enter your Username / Email Address and Password.
 
 ***To begin creating a new repository:*** *Click the 'Create new...' button (looks like a '+' sign at the top left side of the page) and select 'New Repository.'*
@@ -10,9 +10,10 @@
 
           2. Optional: Add a description of the repository.
 
-          3. Decide whether you want the repository to be public, where everyone can see it, or private, where only certain people can see it.
+          3. Decide whether you want the repository to be public or private.
 
-          4. Decide whether to initialize a README or not. You can skip this step it you are importing an existing repository.
+          4. Decide whether to initialize a README or not. 
+          You can skip this step it you are importing an existing repository.
 
           5. Click the green 'Create repository' button.
 
@@ -34,7 +35,7 @@
 
           3. Follow the setup guide to choose the destination folder, components, State Menu shortcut, PATH environment, terminal emulator, and extra options.
 
-          4.**NOTE:** It is recommended that preset options be chosen unless you are aware of the implications of each option.
+          4.NOTE: It is recommended that preset options be chosen unless you are aware of the implications of each option.
 
           5. Click 'Install' and wait got the program to be set up.
 
