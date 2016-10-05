@@ -19,11 +19,12 @@
 
 * Cloning a repository
 
-          1. Navigate to the repository you want to clone / download by going to "https://github.com/[Repository Owner's username]/[Name of Repository].
+          1. Navigate to the repository you want to clone / download.
+          Do this by going to "https://github.com/[Repository Owner's username]/[Name of Repository].
 
-          2. Make sure you are on the "<>Code" tab for the repository.
+          2. Make sure you are on the '<>Code' tab for the repository.
 
-          3. Click the green "Clone or download" button on the left side of the page.
+          3. Click the green 'Clone or download' button on the left side of the page.
 
           4. Either copy the HTTPS URL for the repository, or click the "Download ZIP" button.
 
@@ -31,11 +32,13 @@
 
           1. Download git from [https://git-scm.com](https://git-scm.com).
 
-          2. Run the '.exe' file once it is downloaded.
+          2. Run the downloaded '.exe' file once it has finished downloading.
 
-          3. Follow the setup guide to choose the destination folder, components, State Menu shortcut, PATH environment, terminal emulator, and extra options.
+          3. Follow the setup guide to choose the destination folder, components, State Menu shortcut, 
+          PATH environment, terminal emulator, and extra options.
 
-          4.NOTE: It is recommended that preset options be chosen unless you are aware of the implications of each option.
+          4.NOTE: It is recommended that preset options be chosen unless you are aware of the 
+          implications of each option.
 
           5. Click 'Install' and wait got the program to be set up.
 
