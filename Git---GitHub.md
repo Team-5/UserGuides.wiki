@@ -43,6 +43,7 @@
 * Commands to push an existing repository from the command line.
 
 *Make sure you navigate to your project directory before using these commands.*
+
           git config --global user.name "Your Name Here"
           git config --global user.email "your_email@youremail.com"
           touch README.md
