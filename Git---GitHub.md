@@ -26,9 +26,11 @@
 
           4. Either copy the HTTPS URL for the repository, or click the "Download ZIP" button.
 
-###Adding or changing repositories and pushing them to GitHub.
+###Downloading git.
 
-***NOTE:*** *If you want to be able to use git bash on your own computer, download git from [https://git-scm.com](https://git-scm.com).*
+***NOTE:*** *If you want to be able to use git bash on your own computer's command line, download git from [https://git-scm.com](https://git-scm.com).*
+
+###Adding or changing repositories and pushing them to GitHub.
 
 * Commands to push an existing repository from the command line.
 
