@@ -96,71 +96,70 @@
   ## Convert Unix files to DOS
 `unix2dos`
 ## Editors
-nano ## Simple text editor
-``
-vi ## Advanced text editor
-``
-emacs ## Ultimate text editor
-``
-Other Utilities
-clear ## Clear terminal screen
-``
-date ## Display the date
-``
-cal ## Display a calendar
-``
-watch ## Monitor a command
-``
-env ## Display environment variables
-``
-history ## Display command history
-``
-logout ## Logout of the shell
-``
-exit ## Exit the shell
-``
-Users and Groups
-``
-su ## Switch user
-``
-sudo ## Run a program as another user
-``
-id ## Display user identity
-``
-ulimit ## Display user limits
-``
-who ## Display who is logged in
-``
-w ## Display what users are doing
-``
-users ## Display active user accounts
-``
-last ## Display last user logins
-``
-lastlog ## Display all user’s last login
-``
-wall ## Send a message to all users
-``
-whoami ## Display current user id
-``
-finger ## Display information about a user
-``
-chown ## Change file/directory ownership
-``
-chgrp ## Change file/directory group
-``
-chmod ## Change file/directory permissions
-``
-umask ## Display or set umask settings
-``
-passwd ## Set/change password
-``
-useradd ## Create user accounts
-``
-userdel ## Delete user accounts
-``
-usermod ## Modify user accounts
-``
+ ## Simple text editor
+`nano`
+ ## Advanced text editor
+`vi`
+ ## Ultimate text editor
+`emacs`
+# Other Utilities
+ ## Clear terminal screen
+`clear`
+ ## Display the date
+`date`
+ ## Display a calendar
+`cal`
+ ## Monitor a command
+`watch`
+ ## Display environment variables
+`env`
+ ## Display command history
+`history`
+ ## Logout of the shell
+`logout`
+ ## Exit the shell
+`exit`
+# Users and Groups
+ ## Switch user
+`su`
+ ## Run a program as another user
+`sudo`
+ ## Display user identity
+`id`
+ ## Display user limits
+`ulimit`
+ ## Display who is logged in
+`who`
+ ## Display what users are doing
+`w`
+ ## Display active user accounts
+`users`
+## Display last user logins
+`last`
+ ## Display all user’s last login
+`lastlog`
+ ## Send a message to all users
+`wall`
+ ## Display current user id
+`whoami`
+ ## Display information about a user
+`finger`
+ ## Change file/directory ownership
+`chown`
+ ## Change file/directory group
+`chgrp`
+ ## Change file/directory permissions
+`chmod`
+ ## Display or set umask settings
+`umask`
+ ## Set/change password
+`passwd`
+ ## Create user accounts
+`useradd`
+ ## Delete user accounts
+`userdel`
+ ## Modify user accounts
+`usermod`
 groupadd ## Create group accounts
 ``
 groupdel ## Delete group accounts
