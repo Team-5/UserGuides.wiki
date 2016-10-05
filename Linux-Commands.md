@@ -284,125 +284,125 @@ update-rc.d ## Debian runlevel editor
 ## Rsync client
 `rsync`
 # Hardware Commands
-lspci ## List PCI devices
-``
-pcidump ## List PCI devices
-``
-lsusb ## List USB devices
-``
-lshw ## List hardware devices
-``
-lspcmcia ## List PCMCIA devices
-``
-lshal ## Display all system hardware
-``
-hdparm ## Configure hard drives
-``
-eject ## Eject removable media
-
+## List PCI devices
+`lspci`
+## List PCI devices
+`pcidump`
+## List USB devices
+`lsusb`
+## List hardware devices
+`lshw`
+## List PCMCIA devices
+`lspcmcia`
+## Display all system hardware
+`lshal`
+## Configure hard drives
+`hdparm`
+## Eject removable media
+`eject`
 # Scheduling
-batch ## Run processes when the CPU is free
-``
-at ## Run processes at a specific time
-``
-atq ## Display the at queue
-``
-atrm ## Remove jobs from the at queue
-``
-crontab ## Display/edit cron jobs
-``
+## Run processes when the CPU is free
+`batch`
+## Run processes at a specific time
+`at`
+## Display the at queue
+`atq`
+## Remove jobs from the at queue
+`atrm`
+## Display/edit cron jobs
+`crontab`
 # File System Commands
-fdisk ## Partition editor
-``
-parted ## Partition editor
-``
-mkfs ## Create file systems
-``
-fsck ## Check file systems
-``
-mkswap ## Create swap space
-``
-swapon ## Activate swap space
-``
-swapoff ## Deactivate swap space
-``
-sync ## Flush disk cache
-``
+## Partition editor
+`fdisk`
+## Partition editor
+`parted`
+## Create file systems
+`mkfs`
+## Check file systems
+`fsck`
+## Create swap space
+`mkswap`
+## Activate swap space
+`swapon`
+## Deactivate swap space
+`swapoff`
+## Flush disk cache
+`sync`
 # Backup Commands
-tar ## Archive utility
-``
-dd ## File copy utility
-``
-dump ## Incremental backup utility
-``
-restore ## Restore dump backups
-``
-mt ## Tape device utility
-``
-cpio ##  Archive utility
-``
+## Archive utility
+`tar`
+## File copy utility
+`dd`
+## Incremental backup utility
+`dump`
+## Restore dump backups
+`restore`
+## Tape device utility
+`mt`
+##  Archive utility
+`cpio`
 # Monitoring Commands
-top  ## Performance monitor
-``
-mpstat  ## Performance monitor
-``
-vmstat  ## Virtual memory monitor
-``
-iostat  ## I/O performance monitor
-``
-nfsstat  ## NFS performance monitor
-``
-free  ## Display memory usage
-``
-df  ## Display disk usage
-``
-du  ## Display disk usage
-``
-uname  ## Display system information
-``
-uptime  ## Display system uptime
-``
-lsmod  ## List kernel modules
-``
-modinfo  ## Display module information
-``
-dmesg  ## Display kernel messages
-``
-strace  ## System trace debugger
-``
-ltrace ## Library trace debugger
-``
-ipcs  ## IPC monitor
-``
-sysctl ##  Configure kernel parameters
-``
+## Performance monitor
+`top`
+## Performance monitor
+`mpstat`
+## Virtual memory monitor
+`vmstat`
+## I/O performance monitor
+`iostat`
+## NFS performance monitor
+`nfsstat`
+## Display memory usage
+`free`
+## Display disk usage
+`df`
+## Display disk usage
+`du`
+## Display system information
+`uname`
+## Display system uptime
+`uptime`
+## List kernel modules
+`lsmod`
+## Display module information
+`modinfo`
+## Display kernel messages
+`dmesg`
+## System trace debugger
+`strace`
+## Library trace debugger
+`ltrace`
+## IPC monitor
+`ipcs`
+##  Configure kernel parameters
+`sysctl`
 # Printing Commands
-lp  ## Print files
-``
-lpstat  ## Display printer status
-``
-lpq ## Display print queue
-``
-lprm ## Remove print jobs
-``
-cancel ## Cancel print jobs
-``
-enable ## Enable a printer
-``
+## Print files
+`lp`
+## Display printer status
+`lpstat`
+## Display print queue
+`lpq`
+## Remove print jobs
+`lprm`
+## Cancel print jobs
+`cancel`
+## Enable a printer
+`enable`
 # Software Commands
-dpkg ## Debian package manager
-``
-apt-get ## Debian package utility
-``
-rpm ## Red Hat package manager
-``
-yum ## Red Hat package utility
-``
-emerge ## Gentoo package utility
-``
-pkg_add ## BSD installation utility
-``
-pkg_delete ## BSD uninstallation utility
-``
-make ## Compile software from source
-``
+## Debian package manager
+`dpkg`
+## Debian package utility
+`apt-get`
+## Red Hat package manager
+`rpm`
+## Red Hat package utility
+`yum`
+## Gentoo package utility
+`emerge`
+## BSD installation utility
+`pkg_add`
+## BSD uninstallation utility
+`pkg_delete`
+## Compile software from source
+`make`
