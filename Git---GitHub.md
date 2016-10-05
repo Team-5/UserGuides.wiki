@@ -44,9 +44,9 @@
 
 ###Adding or changing repositories and pushing them to GitHub.
 
-* Commands to push an existing repository from the command line.
-
 *Make sure you have downloaded git and navigate to your project directory before using these commands.*
+
+* Commands to push an existing repository from the command line.
 
           git config --global user.name "[Your Name]"
           git config --global user.email "[YourEmail]@[YourEmail.com]"
