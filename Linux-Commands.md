@@ -73,11 +73,11 @@
 `grep`
   ## Display directory tree
 `tree`
-  ## Display files one page at a time
+ ## Display files one page at a time
 `more`
-  ## Display files one page at a time
+ ## Display files one page at a time
 `less`
-  ## Count words/lines/letters
+ ## Count words/lines/letters
 `wc`
   ## Display files
 `cat`
@@ -148,7 +148,7 @@
 `chown`
  ## Change file/directory group
 `chgrp`
- ## Change file/directory permissions
+## Change file/directory permissions
 `chmod`
  ## Display or set umask settings
 `umask`
