@@ -28,6 +28,8 @@
 
 ###Adding or changing repositories and pushing them to GitHub.
 
+***NOTE:*** *If you want to be able to use git bash on your own computer, download git from [https://git-scm.com](https://git-scm.com).*
+
 * Commands to push an existing repository from the command line.
 
           git remote add origin https://github.com/[Your Username]/[Name of repository].git
