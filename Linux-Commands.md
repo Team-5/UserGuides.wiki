@@ -160,129 +160,129 @@
 `userdel`
 ## Modify user accounts
 `usermod`
-groupadd ## Create group accounts
-``
-groupdel ## Delete group accounts
-``
-groupmod ## Modify group accounts
-``
-Process Control
-ps ## Display running processes
-``
-pgrep ## Search for running processes
-``
-pidof ## Search for PID by name
-``
-pstree ## Displays process in tree view
-``
-kill ## Terminate a process by PID
-``
-killall ## Terminal a process by name
-``
-nice ## Run a program with a modified priority
-``
-renice ## Adjust a program's priority
-``
-nohup ## Run a program immune to hang-ups
-``
-& ## Run a program in the background
-``
-bg ## Move a job to the background
-``
-jobs ## Display running jobs
-``
-fg ## Move a job to the foreground
-``
+## Create group accounts
+`groupadd`
+## Delete group accounts
+`groupdel`
+## Modify group accounts
+`groupmod`
+# Process Control
+## Display running processes
+`ps`
+## Search for running processes
+`pgrep`
+## Search for PID by name
+`pidof`
+## Displays process in tree view
+`pstree`
+## Terminate a process by PID
+`kill`
+## Terminal a process by name
+`killall`
+## Run a program with a modified priority
+`nice`
+## Adjust a program's priority
+`renice`
+## Run a program immune to hang-ups
+`nohup`
+## Run a program in the background
+`&`
+## Move a job to the background
+`bg`
+## Display running jobs
+`jobs`
+## Move a job to the foreground
+`fg`
 # Startup and Shutdown
-shutdown ## Shutdown the computer
-``
-poweroff ##Poweroff the computer
-``
-halt ## Halt the computer
-``
-runlevel ## Display the current runlevel
-``
-telinit ## Change runlevel
-``
-service ## Stop and stop services
-``
-sysv-rc-conf ## Runlevel configuration editor
-``
+## Shutdown the computer
+`shutdown`
+##Poweroff the computer
+`poweroff`
+## Halt the computer
+`halt`
+## Display the current runlevel
+`runlevel`
+## Change runlevel
+`telinit`
+## Stop and stop services
+`service`
+## Runlevel configuration editor
+`sysv-rc-conf`
 update-rc.d ## Debian runlevel editor
 ``
-chkconfig ## Red Hat runlevel editor
-``
-rc-update ## Gentoo runlevel editor
-``
-rc-status ## Gentoo service monitor
-``
+## Red Hat runlevel editor
+`chkconfig`
+## Gentoo runlevel editor
+`rc-update`
+## Gentoo service monitor
+`rc-status`
 # Networking Commands
-hostname ## Display the system hostname
-``
-domainname ## Display the system domain
-``
-ifconfig ## Manage network interfaces
-``
-ifup ## Start network interfaces
-``
-ifdown ## Stop network interfaces
-``
-iwconfig ## Manage wireless interfaces
-``
-iwlist ## Display wireless information
-``
-ethtool ## Display network card info
-``
-arp ## Display the ARP cache
-``
-ping ## Send ICMP echo requests
-``
-traceroute ## Trace network paths
-``
-tracepath ## Trace network paths
-``
-nslookup ## Query DNS servers
-``
-dig ## Query DNS servers
-``
-host ## Query DNS servers
-``
-whois ## Query the whois database
-``
-dhclient ## Linux DHCP client
-``
-netstat ## Display network status
-``
-route ## Manage network routes
-``
-tcpdump ## Capture network packets
-``
-nmap ## Scan remote computers
-``
-wavemon ## Monitor wireless connections
-``
-smbtree ## Display SMB servers/shares
-``
-nmblookup ## Look up NetBIOS information
-``
-mount ## Mount file systems
-``
-showmount ## Show mounted file systems
-``
-umount ## Unmount file systems
-``
-ssh ## SSH client
-``
-telnet ## Telnet client
-``
-ftp ## FTP client
-``
-ncftp ## Scriptable FTP client
-``
-mail ## Email client
-``
-rsync ## Rsync client
-``
+## Display the system hostname
+`hostname`
+## Display the system domain
+`domainname`
+## Manage network interfaces
+`ifconfig`
+## Start network interfaces
+`ifup `
+## Stop network interfaces
+`ifdown`
+## Manage wireless interfaces
+`iwconfig`
+## Display wireless information
+`iwlist`
+## Display network card info
+`ethtool`
+## Display the ARP cache
+`ethtool`
+## Send ICMP echo requests
+`ping`
+## Trace network paths
+`traceroute`
+## Trace network paths
+`tracepath`
+## Query DNS servers
+`nslookup`
+## Query DNS servers
+`dig`
+## Query DNS servers
+`host`
+## Query the whois database
+`whois`
+## Linux DHCP client
+`dhclient`
+## Display network status
+`netstat`
+## Manage network routes
+`route`
+## Capture network packets
+`tcpdump`
+## Scan remote computers
+`nmap`
+## Monitor wireless connections
+`wavemon`
+## Display SMB servers/shares
+`smbtree`
+## Look up NetBIOS information
+`nmblookup`
+## Mount file systems
+`mount`
+## Show mounted file systems
+`showmount`
+## Unmount file systems
+`umount`
+## SSH client
+`ssh`
+## Telnet client
+`telnet`
+## FTP client
+`ftp`
+## Scriptable FTP client
+`ncftp`
+## Email client
+`mail`
+## Rsync client
+`rsync`
 # Hardware Commands
 lspci ## List PCI devices
 ``
