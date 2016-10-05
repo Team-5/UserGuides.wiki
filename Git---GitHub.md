@@ -50,8 +50,8 @@
 
           git config --global user.name "[Your Name]"
           git config --global user.email "[YourEmail]@[YourEmail.com]"
-          touch README.md          (This will create a README.md file)
-          git init           (This will initial the repository)
+          touch README.md (This will create a README.md file)
+          git init (This will initial the repository)
           git add README.md
           git commit -m "[Describe your comments or changes]"
           git remote add origin https://github.com/[Your Username]/[Name of Repository].git
@@ -59,7 +59,7 @@
 
 * Commands to change the URL of a cloned / downloaded repository.
 
-          git remote -v           (This will show you the current URL destination)
+          git remote -v (This will show you the current URL destination)
           git remote set-url origin https://github.com/[Your Username]/[Name of Repository].git
           
           This should change the cloned repository's URL to your repository's URL. 
@@ -77,4 +77,5 @@
 
           3. Click the 'Delete this repository,' enter the name of the repository.
 
-          4. Now you can confirm that you understand the consequences of deleting the repository and it will then be deleted.
+          4. Now you can confirm that you understand the consequences of deleting 
+          the repository and it will then be deleted.
