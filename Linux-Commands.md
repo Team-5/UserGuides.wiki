@@ -12,9 +12,11 @@
 `mkdir year1`
 ## Changing directory
 `cd year1`
-Help Commands
-man - Online manual
-whatis - Displays manual descriptions
+## Help Commands
+##Online manual
+`man`
+##Displays manual descriptions
+`whatis`
 ## Move files
 `mv`
 ## Copy files
