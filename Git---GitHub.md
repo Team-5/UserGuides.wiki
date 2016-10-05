@@ -19,8 +19,8 @@
 
 * Cloning a repository
 
-          1. Navigate to the repository you want to clone / download.
-          Do this by going to "https://github.com/[Repository Owner's username]/[Name of Repository].
+          1. Navigate to the repository you want to clone / download. You can do this by going to 
+          "https://github.com/[Repository Owner's username]/[Name of Repository].
 
           2. Make sure you are on the '<>Code' tab for the repository.
 
@@ -34,8 +34,8 @@
 
           2. Run the downloaded '.exe' file once it has finished downloading.
 
-          3. Follow the setup guide to choose the destination folder, components, State Menu shortcut, 
-          PATH environment, terminal emulator, and extra options.
+          3. Follow the setup guide to choose the destination folder, components, 
+          State Menu shortcut, PATH environment, terminal emulator, and extra options.
 
           4.NOTE: It is recommended that preset options be chosen unless you are aware of the 
           implications of each option.
