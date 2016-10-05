@@ -41,9 +41,15 @@
 ###Adding or changing repositories and pushing them to GitHub.
 
 * Commands to push an existing repository from the command line.
-
-          git remote add origin https://github.com/[Your Username]/[Name of repository].git
-          git push -u origin master
+**Make sure you navigate to your project directory before using these commands.**
+          git config --global user.name "Your Name Here"
+          git config --global user.email "your_email@youremail.com"
+          touch README.md
+          git init
+          git add README.md
+          git commit -m "first commit"
+          git remote add origin https://github.com/gitusername/reposname.git
+          git push -u origin master 
 
 * Commands to change the URL of a cloned / downloaded repository.
 
