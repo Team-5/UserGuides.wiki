@@ -1,15 +1,15 @@
 # Linux Commands Guide
 `Login by entering your username and password which will not appear when type`
 ## Logout Command
-Logout
+`Logout`
 ## Change Password
-passwd
+`passwd`
 ## List of all your files
-ls
+`ls`
 ## Long List of all your files
-ls -la
+``ls -la
 ## Creating a directory For example named year1
-mkdir year1
+`mkdir year1`
 ## Changing directory
-cd year1
+`cd year1`
 
