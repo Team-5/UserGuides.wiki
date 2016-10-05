@@ -17,45 +17,82 @@ man - Online manual
 whatis - Displays manual descriptions
 ## Move files
 `mv`
-cp - ## Copy files
-rm - ## Delete files
-mkdir -## Create directories
-rmdir -## Remove directories
-find -## Search for files (slow)
-locate - ## Search for files (faster)
-whereis - ## Display binary file location
-which - ## Display binary file location
-file - ## Display file type
-size - ## Display file size
-stat - ## Display file statistics
-fuser - ## Identify open files
-touch - ## Update file timestamps
-lsof - ## List open files
-cksum - ## Calculate checksum
-md5sum - ## Calculate md5sum
-ln - ## Create a link
-alias - ## Display/edit command aliases
-gzip - ## Compress files
-gunzip - ## Uncompress files
-shred - ## Securely delete files
-head - ## Display the head of a file
-tail - ## Display the tail of a file
-tee - ## Display and redirect output
-sort - ## Sort input files/streams
-grep - ## Display matching results
-tree - ## Display directory tree
-more - ## Display files one page at a time
-less - ## Display files one page at a time
-wc - ## Count words/lines/letters
-cat - ## Display files
-zcat - ## Display compressed files
-diff - ## Show differences between files
-strings - ## Display printable characters
-sed - ## Text editing utility
-awk - ## Text processing utility
-dos2unix - ## Convert DOS files to Unix
-unix2dos - ## Convert Unix files to DOS
-
+## Copy files
+`cp`
+ ## Delete files
+`rm`
+ ## Create directories
+`mkdir`
+## Remove directories
+`rmdir `
+ ## Search for files (slow)
+`find`
+ ## Search for files (faster)
+`locate`
+ ## Display binary file location
+`whereis`
+## Display binary file location
+`which`
+## Display file type
+`file `
+## Display file size
+`size`
+## Display file statistics
+`stat`
+## Identify open files
+`fuser`
+## Update file timestamps
+`touch`
+## List open files
+`lsof`
+## Calculate checksum
+`cksum`
+ ## Calculate md5sum
+`md5sum `
+  ## Create a link
+`ln`
+  ## Display/edit command aliases
+`alias`
+  ## Compress files
+`gzip`
+  ## Uncompress files
+`gunzip`
+  ## Securely delete files
+`shred`
+  ## Display the head of a file
+`head`
+  ## Display the tail of a file
+`tail`
+  ## Display and redirect output
+`tee`
+  ## Sort input files/streams
+`sort`
+  ## Display matching results
+`grep`
+  ## Display directory tree
+`tree`
+  ## Display files one page at a time
+`more`
+  ## Display files one page at a time
+`less`
+  ## Count words/lines/letters
+`wc`
+  ## Display files
+`cat`
+  ## Display compressed files
+`zcat`
+  ## Show differences between files
+`diff`
+  ## Display printable characters
+`strings`
+  ## Text editing utility
+`sed`
+ ## Text processing utility
+`awk`
+  ## Convert DOS files to Unix
+`dos2unix`
+  ## Convert Unix files to DOS
+`unix2dos`
 Editors
 nano - ## Simple text editor
 vi - ## Advanced text editor
