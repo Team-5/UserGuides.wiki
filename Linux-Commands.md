@@ -15,7 +15,8 @@
 Help Commands
 man - Online manual
 whatis - Displays manual descriptions
-mv - ## Move files
+## Move files
+`mv`
 cp - ## Copy files
 rm - ## Delete files
 mkdir -## Create directories
