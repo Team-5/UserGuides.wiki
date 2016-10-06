@@ -80,7 +80,11 @@
           of a file to add to the next commit. This will present you with a chunk of changes 
           and prompt you for a command. Use 'y' to stage the chunk, 'n' to ignore the chunk,
           's' to split it into smaller chunks, 'e' to manually edit the chunk, 
-          and 'q' to exit.
+          and 'q' to exit.)
+
+          git commit -m "[insert message about your commit]"
+
+          git push -u origin master
 
 * Commands to change the URL of a cloned / downloaded repository.
 
