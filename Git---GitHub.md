@@ -82,6 +82,8 @@
           's' to split it into smaller chunks, 'e' to manually edit the chunk, 
           and 'q' to exit.)
 
+          Option 4: git add -A or git add --all (This will stage all changes made)
+
           git commit -m "[insert message about your commit]"
 
           git push -u origin master
