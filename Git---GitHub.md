@@ -72,12 +72,12 @@
 
 * Commands to add changes to a repository and commit them from the Command Line.
 
-          git add [FileName] (Stage all changes in FileName for the next commit.)
+          Option 1: git add [File] (Stage all changes in file for the next commit.)
 
-          git add [DirectoryName] (Stage all changes in DirectoryName for the next commit.)
+          Option 2: git add [Directory] (Stage all changes in directory for the next commit.)
 
-          git add -p (This is an interactive staging session that lets you choose portions 
-          of a file to add to the next commit. This will present you with a chunk of changes 
+          Option 3: git add -p (This is an interactive staging session that lets you choose 
+          parts of a file to add to the next commit. It will present you with chunks of changes 
           and prompt you for a command. Use 'y' to stage the chunk, 'n' to ignore the chunk,
           's' to split it into smaller chunks, 'e' to manually edit the chunk, 
           and 'q' to exit.)
