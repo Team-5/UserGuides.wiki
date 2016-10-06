@@ -77,7 +77,7 @@
           Option 2: git add [Directory] (Stage all changes in directory for the next commit.)
 
           Option 3: git add -p (This is an interactive staging session that lets you choose 
-          parts of a file to add to the next commit. It will present you with chunks of changes 
+          parts of a file to add to the next commit. Presents you with chunks of changes 
           and prompt you for a command. Use 'y' to stage the chunk, 'n' to ignore the chunk,
           's' to split it into smaller chunks, 'e' to manually edit the chunk, 
           and 'q' to exit.)
