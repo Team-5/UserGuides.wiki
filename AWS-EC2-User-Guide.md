@@ -58,7 +58,7 @@
 					
           4. Select View Instances
 
-***To select an instance already made:*** 	
+###Selecting an existing Instance: 	
                                     
           1. Select Instances
 					        
@@ -68,7 +68,7 @@
                                                 
           4. Select Instance State: Start
 
-***Set previsions:***			
+###Setting Previsions:			
                                       
           1. Select the box of server that was launched
 					
