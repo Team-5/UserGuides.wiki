@@ -9,9 +9,9 @@
 
           1. Select Community AMI’s
 
-	  2. Search for AMI (ex: Ubuntu 16.04 hvm ssd 201609)
+          2. Search for AMI (ex: Ubuntu 16.04 hvm ssd 201609)
 
-	  3. Select the desired AMI (select most recent AMI)
+          3. Select the desired AMI (select most recent AMI)
 
 * Step 2: Choose an Instance Type   
                                 
