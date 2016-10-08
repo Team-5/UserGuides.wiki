@@ -3,21 +3,16 @@
 #Contributing Authors:
 
 ###Git / GitHub
-
-     Jason Whiting
+Jason Whiting
 
 ###AWS
-
-     Lisa Caswell
+Lisa Caswell
 
 ###Java JDBC
-
-     Jeremy Wiles
+Jeremy Wiles
 
 ###Linux Commands
-
-     Willie Scott
+Willie Scott
 
 ###SQL / MySQL
-
-     Lucas Johns
+Lucas Johns
