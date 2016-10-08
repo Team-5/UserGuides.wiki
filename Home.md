@@ -1,18 +1,18 @@
 ###Welcome to the UserGuides wiki!
 
-#Contributing Authors:
+#Contributing Authors
 
-###Git / GitHub
+###Git / GitHub:
 Jason Whiting
 
-###AWS
+###AWS:
 Lisa Caswell
 
-###Java JDBC
+###Java JDBC:
 Jeremy Wiles
 
-###Linux Commands
+###Linux Commands:
 Willie Scott
 
-###SQL / MySQL
+###SQL / MySQL:
 Lucas Johns
