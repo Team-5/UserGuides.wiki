@@ -15,9 +15,10 @@
 
 * Step 2: Choose an Instance Type   
                                 
-          1. Select the type of instance desired with correct number of vCPUs and memory required
+          1. Select the type of instance desired with correct number of
+          vCPUs and memory required
 
-	  2. Select Next: Configure Instance Details
+          2. Select Next: Configure Instance Details
 
 * Step 3:  Configure Instance Details   
                             
@@ -32,7 +33,7 @@
           1. Select the size (GiB) needed
 
           2. Select volume type needed (ex: general purpose)
-			  
+
           3. select Next: Tag Instance
 
 * Step 5: Tag Instance
