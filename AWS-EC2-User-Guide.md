@@ -3,7 +3,7 @@
 #####Enter Login and Password
 #####Under AWS Services select EC2 (under Compute)
 
-***To Create a new instance:***  *Select Launch Instance and follow the following steps*
+###To Create a new instance:  *Select Launch Instance and follow the following steps*
 
 * Step 1:  Choose an AMI    
 
@@ -58,7 +58,7 @@
 					
           4. Select View Instances
 
-###Selecting an existing Instance: 	
+###To Select an existing Instance: 	
                                     
           1. Select Instances
 					        
@@ -68,7 +68,7 @@
                                                 
           4. Select Instance State: Start
 
-###Setting Previsions:			
+###To Set Previsions:			
                                       
           1. Select the box of server that was launched
 					
