@@ -1,408 +1,613 @@
-# Linux Commands Guide
-`Login by entering your username and password which will not appear when typed`
-## Logout Command
-`Logout`
-## Change Password
-`passwd`
-## List of all your files
-`ls`
-## Long List of all your files
-`ls -la`
-## Creating a directory For example named year1
-`mkdir year1`
-## Changing directory
-`cd year1`
-## Help Commands
-##Online manual
-`man`
-##Displays manual descriptions
-`whatis`
-##Move files
-`mv`
-##Copy files
-`cp`
-##Delete files
-`rm`
-##Create directories
-`mkdir`
-##Remove directories
-`rmdir`
-##Search for files (slow)
-`find`
-##Search for files (faster)
-`locate`
-## Display binary file location
-`whereis`
-## Display binary file location
-`which`
-## Display file type
-`file `
-## Display file size
-`size`
-## Display file statistics
-`stat`
-## Identify open files
-`fuser`
-## Update file timestamps
-`touch`
-## List open files
-`lsof`
-## Calculate checksum
-`cksum`
-## Calculate md5sum
-`md5sum `
-## Create a link
-`ln`
-## Display/edit command aliases
-`alias`
-## Compress files
-`gzip`
-## Uncompress files
-`gunzip`
-## Securely delete files
-`shred`
-## Display the head of a file
-`head`
-## Display the tail of a file
-`tail`
-## Display and redirect output
-`tee`
-## Sort input files/streams
-`sort`
-## Display matching results
-`grep`
-## Display directory tree
-`tree`
-## Display files one page at a time
-`more`
-## Display files one page at a time
-`less`
-## Count words/lines/letters
-`wc`
-## Display files
-`cat`
-## Display compressed files
-`zcat`
-## Show differences between files
-`diff`
-## Display printable characters
-`strings`
-## Text editing utility
-`sed`
-## Text processing utility
-`awk`
-## Convert DOS files to Unix
-`dos2unix`
-## Convert Unix files to DOS
-`unix2dos`
-## Editors
-## Simple text editor
-`nano`
-## Advanced text editor
-`vi`
-## Ultimate text editor
-`emacs`
-# Other Utilities
-## Clear terminal screen
-`clear`
-## Display the date
-`date`
-## Display a calendar
-`cal`
-## Monitor a command
-`watch`
-## Display environment variables
-`env`
-## Display command history
-`history`
-## Logout of the shell
+#Linux Commands Guide
+#####Login by entering your username and password which will not appear when typed
+
+###Logout Command
 `logout`
-## Exit the shell
-`exit`
-# Users and Groups
-## Switch user
-`su`
-## Run a program as another user
-`sudo`
-## Display user identity
-`id`
-## Display user limits
-`ulimit`
-## Display who is logged in
-`who`
-## Display what users are doing
-`w`
-## Display active user accounts
-`users`
-## Display last user logins
-`last`
-## Display all user’s last login
-`lastlog`
-## Send a message to all users
-`wall`
-## Display current user id
-`whoami`
-## Display information about a user
-`finger`
-## Change file/directory ownership
-`chown`
- ## Change file/directory group
-`chgrp`
-## Change file/directory permissions
-`chmod`
-## Display or set umask settings
-`umask`
-## Set/change password
+
+###Change Password
 `passwd`
-## Create user accounts
+
+###Listing files
+`ls`
+
+`ls -la`
+
+###Creating a directory (Ex. year1)
+`mkdir year1`
+
+###Changing directory
+`cd year1`
+
+#Help Commands
+
+###Online manual
+`man`
+
+###Display manual descriptions
+`whatis`
+
+###Move files
+`mv`
+
+###Copy files
+`cp`
+
+###Delete files
+`rm`
+
+###Remove directories
+`rmdir`
+
+###Search for files (slow)
+`find`
+
+###Search for files (faster)
+`locate`
+
+###Display binary file location
+`whereis`
+
+###Display binary file location
+`which`
+
+###Display file type
+`file `
+
+###Display file size
+`size`
+
+###Display file statistics
+`stat`
+
+###Identify open files
+`fuser`
+
+###Update file timestamps
+`touch`
+
+###List open files
+`lsof`
+
+###Calculate checksum
+`cksum`
+
+###Calculate md5sum
+`md5sum `
+
+###Create a link
+`ln`
+
+###Display/edit command aliases
+`alias`
+
+###Compress files
+`gzip`
+
+###Uncompress files
+`gunzip`
+
+###Securely delete files
+`shred`
+
+###Display the head of a file
+`head`
+
+###Display the tail of a file
+`tail`
+
+###Display and redirect output
+`tee`
+
+###Sort input files/streams
+`sort`
+
+###Display matching results
+`grep`
+
+###Display directory tree
+`tree`
+
+###Display files one page at a time
+`more`
+
+###Display files one page at a time
+`less`
+
+###Count words/lines/letters
+`wc`
+
+###Display files
+`cat`
+
+###Display compressed files
+`zcat`
+
+###Show differences between files
+`diff`
+
+###Display printable characters
+`strings`
+
+###Text editing utility
+`sed`
+
+###Text processing utility
+`awk`
+
+###Convert DOS files to Unix
+`dos2unix`
+
+###Convert Unix files to DOS
+`unix2dos`
+
+#Editors
+
+###Simple text editor
+`nano`
+
+###Advanced text editor
+`vi`
+
+###Ultimate text editor
+`emacs`
+
+#Other Utilities
+
+###Clear terminal screen
+`clear`
+
+###Display the date
+`date`
+
+###Display a calendar
+`cal`
+
+###Monitor a command
+`watch`
+
+###Display environment variables
+`env`
+
+###Display command history
+`history`
+
+###Logout of the shell
+`logout`
+
+###Exit the shell
+`exit`
+
+#Users and Groups
+
+###Switch user
+`su`
+
+###Run a program as another user
+`sudo`
+
+###Display user identity
+`id`
+
+###Display user limits
+`ulimit`
+
+###Display who is logged in
+`who`
+
+###Display what users are doing
+`w`
+
+###Display active user accounts
+`users`
+
+###Display last user logins
+`last`
+
+###Display all user’s last login
+`lastlog`
+
+###Send a message to all users
+`wall`
+
+###Display current user id
+`whoami`
+
+###Display information about a user
+`finger`
+
+###Change file/directory ownership
+`chown`
+
+###Change file/directory group
+`chgrp`
+
+###Change file/directory permissions
+`chmod`
+
+###Display or set umask settings
+`umask`
+
+###Set/change password
+`passwd`
+
+###Create user accounts
 `useradd`
-## Delete user accounts
+
+###Delete user accounts
 `userdel`
-## Modify user accounts
+
+###Modify user accounts
 `usermod`
-## Create group accounts
+
+###Create group accounts
 `groupadd`
-## Delete group accounts
+
+###Delete group accounts
 `groupdel`
-## Modify group accounts
+
+###Modify group accounts
 `groupmod`
-# Process Control
-## Display running processes
+
+#Process Control
+
+###Display running processes
 `ps`
-## Search for running processes
+
+###Search for running processes
 `pgrep`
-## Search for PID by name
+
+###Search for PID by name
 `pidof`
-## Displays process in tree view
+
+###Displays process in tree view
 `pstree`
-## Terminate a process by PID
+
+###Terminate a process by PID
 `kill`
-## Terminal a process by name
+
+###Terminal a process by name
 `killall`
-## Run a program with a modified priority
+
+###Run a program with a modified priority
 `nice`
-## Adjust a program's priority
+
+###Adjust a program's priority
 `renice`
-## Run a program immune to hang-ups
+
+###Run a program immune to hang-ups
 `nohup`
-## Run a program in the background
+
+###Run a program in the background
 `&`
-## Move a job to the background
+
+###Move a job to the background
 `bg`
-## Display running jobs
+
+###Display running jobs
 `jobs`
-## Move a job to the foreground
+
+###Move a job to the foreground
 `fg`
-# Startup and Shutdown
-## Shutdown the computer
+
+#Startup and Shutdown
+
+###Shutdown the computer
 `shutdown`
-##Poweroff the computer
+
+###Poweroff the computer
 `poweroff`
-## Halt the computer
+
+###Halt the computer
 `halt`
-## Display the current runlevel
+
+###Display the current runlevel
 `runlevel`
-## Change runlevel
+
+###Change runlevel
 `telinit`
-## Stop and stop services
+
+###Stop and stop services
 `service`
-## Runlevel configuration editor
+
+###Runlevel configuration editor
 `sysv-rc-conf`
 update-rc.d ## Debian runlevel editor
 ``
-## Red Hat runlevel editor
+
+###Red Hat runlevel editor
 `chkconfig`
-## Gentoo runlevel editor
+
+###Gentoo runlevel editor
 `rc-update`
-## Gentoo service monitor
+
+###Gentoo service monitor
 `rc-status`
-# Networking Commands
-## Display the system hostname
+
+#Networking Commands
+
+###Display the system hostname
 `hostname`
-## Display the system domain
+
+###Display the system domain
 `domainname`
-## Manage network interfaces
+
+###Manage network interfaces
 `ifconfig`
-## Start network interfaces
+
+###Start network interfaces
 `ifup `
-## Stop network interfaces
+
+###Stop network interfaces
 `ifdown`
-## Manage wireless interfaces
+
+###Manage wireless interfaces
 `iwconfig`
-## Display wireless information
+
+###Display wireless information
 `iwlist`
-## Display network card info
+
+###Display network card info
 `ethtool`
-## Display the ARP cache
+
+###Display the ARP cache
 `ethtool`
-## Send ICMP echo requests
+
+###Send ICMP echo requests
 `ping`
-## Trace network paths
+
+###Trace network paths
 `traceroute`
-## Trace network paths
+
+###Trace network paths
 `tracepath`
-## Query DNS servers
+
+###Query DNS servers
 `nslookup`
-## Query DNS servers
+
+###Query DNS servers
 `dig`
-## Query DNS servers
+
+###Query DNS servers
 `host`
-## Query the whois database
+
+###Query the whois database
 `whois`
-## Linux DHCP client
+
+###Linux DHCP client
 `dhclient`
-## Display network status
+
+###Display network status
 `netstat`
-## Manage network routes
+
+###Manage network routes
 `route`
-## Capture network packets
+
+###Capture network packets
 `tcpdump`
-## Scan remote computers
+
+###Scan remote computers
 `nmap`
-## Monitor wireless connections
+
+###Monitor wireless connections
 `wavemon`
-## Display SMB servers/shares
+
+###Display SMB servers/shares
 `smbtree`
-## Look up NetBIOS information
+
+###Look up NetBIOS information
 `nmblookup`
-## Mount file systems
+
+###Mount file systems
 `mount`
-## Show mounted file systems
+
+###Show mounted file systems
 `showmount`
-## Unmount file systems
+
+###Unmount file systems
 `umount`
-## SSH client
+
+###SSH client
 `ssh`
-## Telnet client
+
+###Telnet client
 `telnet`
-## FTP client
+
+###FTP client
 `ftp`
-## Scriptable FTP client
+
+###Scriptable FTP client
 `ncftp`
-## Email client
+
+###Email client
 `mail`
-## Rsync client
+
+###Rsync client
 `rsync`
-# Hardware Commands
-## List PCI devices
+
+#Hardware Commands
+
+###List PCI devices
 `lspci`
-## List PCI devices
+
+###List PCI devices
 `pcidump`
-## List USB devices
+
+###List USB devices
 `lsusb`
-## List hardware devices
+
+###List hardware devices
 `lshw`
-## List PCMCIA devices
+
+###List PCMCIA devices
 `lspcmcia`
-## Display all system hardware
+
+###Display all system hardware
 `lshal`
-## Configure hard drives
+
+###Configure hard drives
 `hdparm`
-## Eject removable media
+
+###Eject removable media
 `eject`
-# Scheduling
-## Run processes when the CPU is free
+
+#Scheduling
+
+###Run processes when the CPU is free
 `batch`
-## Run processes at a specific time
+
+###Run processes at a specific time
 `at`
-## Display the at queue
+
+###Display the at queue
 `atq`
-## Remove jobs from the at queue
+
+###Remove jobs from the at queue
 `atrm`
-## Display/edit cron jobs
+
+###Display/edit cron jobs
 `crontab`
-# File System Commands
-## Partition editor
+
+#File System Commands
+
+###Partition editor
 `fdisk`
-## Partition editor
+
+###Partition editor
 `parted`
-## Create file systems
+
+###Create file systems
 `mkfs`
-## Check file systems
+
+###Check file systems
 `fsck`
-## Create swap space
+
+###Create swap space
 `mkswap`
-## Activate swap space
+
+###Activate swap space
 `swapon`
-## Deactivate swap space
+
+###Deactivate swap space
 `swapoff`
-## Flush disk cache
+
+###Flush disk cache
 `sync`
-# Backup Commands
-## Archive utility
+
+#Backup Commands
+
+###Archive utility
 `tar`
-## File copy utility
+
+###File copy utility
 `dd`
-## Incremental backup utility
+
+###Incremental backup utility
 `dump`
-## Restore dump backups
+
+###Restore dump backups
 `restore`
-## Tape device utility
+
+###Tape device utility
 `mt`
-##  Archive utility
+
+###Archive utility
 `cpio`
-# Monitoring Commands
-## Performance monitor
+
+#Monitoring Commands
+
+###Performance monitor
 `top`
-## Performance monitor
+
+###Performance monitor
 `mpstat`
-## Virtual memory monitor
+
+###Virtual memory monitor
 `vmstat`
-## I/O performance monitor
+
+###I/O performance monitor
 `iostat`
-## NFS performance monitor
+
+###NFS performance monitor
 `nfsstat`
-## Display memory usage
+
+###Display memory usage
 `free`
-## Display disk usage
+
+###Display disk usage
 `df`
-## Display disk usage
+
+###Display disk usage
 `du`
-## Display system information
+
+###Display system information
 `uname`
-## Display system uptime
+
+###Display system uptime
 `uptime`
-## List kernel modules
+
+###List kernel modules
 `lsmod`
-## Display module information
+
+###Display module information
 `modinfo`
-## Display kernel messages
+
+###Display kernel messages
 `dmesg`
-## System trace debugger
+
+###System trace debugger
 `strace`
-## Library trace debugger
+
+###Library trace debugger
 `ltrace`
-## IPC monitor
+
+###IPC monitor
 `ipcs`
-##  Configure kernel parameters
+
+###Configure kernel parameters
 `sysctl`
-# Printing Commands
-## Print files
+
+#Printing Commands
+
+###Print files
 `lp`
-## Display printer status
+
+###Display printer status
 `lpstat`
-## Display print queue
+
+###Display print queue
 `lpq`
-## Remove print jobs
+
+###Remove print jobs
 `lprm`
-## Cancel print jobs
+
+###Cancel print jobs
 `cancel`
-## Enable a printer
+
+###Enable a printer
 `enable`
-# Software Commands
-## Debian package manager
+
+#Software Commands
+
+###Debian package manager
 `dpkg`
-## Debian package utility
+
+###Debian package utility
 `apt-get`
-## Red Hat package manager
+
+###Red Hat package manager
 `rpm`
-## Red Hat package utility
+
+###Red Hat package utility
 `yum`
-## Gentoo package utility
+
+###Gentoo package utility
 `emerge`
-## BSD installation utility
+
+###BSD installation utility
 `pkg_add`
-## BSD uninstallation utility
+
+###BSD uninstallation utility
 `pkg_delete`
-## Compile software from source
+
+###Compile software from source
 `make`
