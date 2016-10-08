@@ -43,11 +43,23 @@
           4. UPDATE —  changes an existing value in a column or group of 
           columns in a table.
 
-          5. CREATE TABLE —  creates a table with the column names the user provides. The user also needs to specify a type for the data in each column. Data types vary from one RDBMS to another, so a user might need to use metadata to establish the data types used by a particular database. CREATE TABLE is normally used less often than the data manipulation commands because a table is created only once, whereas adding or deleting rows or changing individual values generally occurs more frequently.
+          5. CREATE TABLE —  creates a table with the column names the user provides. 
+          The user also needs to specify a type for the data in each column. Data 
+          types vary from one RDBMS to another, so a user might need to use metadata 
+          to establish the data types used by a particular database. CREATE TABLE is 
+          normally used less often than the data manipulation commands because a table 
+          is created only once, whereas adding or deleting rows or changing individual 
+          values generally occurs more frequently.
 
-          6. DROP TABLE —  deletes all rows and removes the table definition from the database. A JDBC API implementation is required to support the DROP TABLE command as specified by SQL92, Transitional Level. However, support for the CASCADE and RESTRICT options of DROP TABLE is optional. In addition, the behavior of DROP TABLE is implementation-defined when there are views or integrity constraints defined that reference the table being dropped.
+          6. DROP TABLE —  deletes all rows and removes the table definition from 
+          the database. A JDBC API implementation is required to support the DROP 
+          TABLE command as specified by SQL92, Transitional Level. However, support 
+          for the CASCADE and RESTRICT options of DROP TABLE is optional. In addition, 
+          the behavior of DROP TABLE is implementation-defined when there are views or 
+          integrity constraints defined that reference the table being dropped.
 
-          7. ALTER TABLE —  adds or removes a column from a table. It also adds or drops table constraints and alters column attributes
+          7. ALTER TABLE —  adds or removes a column from a table. It also adds or 
+          drops table constraints and alters column attributes
 
 
 
