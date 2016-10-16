@@ -1,4 +1,4 @@
-#AWS EC2 User Guide
+#AWS EC2
 ####Select the Sign In to the Console button
 ####Enter Login and Password
 ####Under AWS Services select EC2 (under Compute)
