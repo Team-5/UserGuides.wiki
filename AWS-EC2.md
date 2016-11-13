@@ -3,7 +3,7 @@
 ####Enter Login and Password
 ####Under AWS Services select EC2 (under Compute)
 
-###To Create a new instance:  *Select Launch Instance and follow the following steps*
+###To Create a new instance:  *Select Launch Instance and follow these steps*
 
 * Step 1:  Choose an AMI    
 
@@ -57,6 +57,16 @@
           3. Select an existing key or create a new key pair
 					
           4. Select View Instances
+
+###To Create a new key pair:
+
+          1. Select create a new key pair
+           
+          2. Set key pair name
+
+          3. Select Download Key Pair
+
+          4. Save key pair file on local machine or flashdrive
 
 ###To Select an existing Instance: 	
                                     
