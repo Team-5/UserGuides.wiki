@@ -1,6 +1,6 @@
 #Linux Commands Guide
 #####Login by entering your username and password which will not appear when typed
-
+## Beginner Commands 
 ###Logout Command `logout`
 ###Change Password `passwd`
 ###Listing files `ls` `ls -la`
@@ -18,6 +18,7 @@
 ###Display file statistics `stat`
 ###List open files `lsof`
 ###Create a link `ln`
+##Intermdeiate Commands 
 ###Display/edit command aliases `alias`
 ###Compress files `gzip`
 ###Uncompress files `gunzip`
