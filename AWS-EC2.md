@@ -1,12 +1,13 @@
 #AWS EC2 User Guide
-####Select the Sign In to the Console button
-####Enter Login and Password
-####Under AWS Services select EC2 (under Compute)
 
 ###AWS
 Amazon Web Services (AWS) is a server hosting service which users can create and run servers for Cloud based computing. To create an account follow this link: https://aws.amazon.com  If you are a student you can receive free credits for select services offered by AWS. You will be requested to enter in your billing address and credit card information.
 
-###To Create a new instance:  *Select Launch Instance and follow these steps*
+####Select the Sign In to the Console button
+####Enter Login and Password
+####Under AWS Services select EC2 (under Compute)
+
+###To Create a New Instance:  *Select Launch Instance and follow these steps*
 
 * Step 1:  Choose an AMI    
 
@@ -61,7 +62,7 @@ Amazon Web Services (AWS) is a server hosting service which users can create and
 					
           4. Select View Instances
 
-###To Create a new key pair:
+###To Create a New Key Pair:
 
           1. Select create a new key pair
            
@@ -71,7 +72,7 @@ Amazon Web Services (AWS) is a server hosting service which users can create and
 
           4. Save key pair file on local machine or flashdrive
 
-###To Select an existing Instance: 	
+###To Select an Existing Instance: 	
                                     
           1. Select Instances
 					        
