@@ -47,10 +47,6 @@
 
           4. Click 'Install' and wait got the program to be set up.
 
-**Here is an image of the 'Git Bash' window.**
-
-
-
 ---
 
 ###Adding or changing repositories and pushing them to GitHub.
@@ -129,9 +125,9 @@
 
 ###Merging files using GitHub.
 
-**If you are working with multiple people on the same repository, merging is necessary to
+*If you are working with multiple people on the same repository, merging is necessary to
 avoid and conflicting changes. If the repository and its files have not been changed while
-you were working on them, then merging is not necessary."
+you were working on them, then merging is not necessary.*
 
           1. Use the 'git merge' command to pull the changes to your files.
 
