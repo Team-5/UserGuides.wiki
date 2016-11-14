@@ -2,6 +2,8 @@
 #####Select the 'Sign In' button on the GitHub Home page.
 #####Enter your Username / Email Address and Password.
 
+---
+
 ***To begin creating a new repository:*** *Click the 'Create new...' button (looks like a '+' sign at the top left side of the page) and select 'New Repository.'*
 
 * Creating the repository
@@ -26,13 +28,16 @@
 
           3. Click the green 'Clone or download' button on the left side of the page.
 
-          4. Either copy the HTTPS URL for the repository, or click the "Download ZIP" button.
+          4. Either copy the HTTPS URL for the repository, or click the "Download ZIP" 
+          button.
+
+---
 
 ###Downloading git.
 
-          1. Download git from [https://git-scm.com](https://git-scm.com).
+          1. Download git from the following URL: 'https://git-scm.com'.
 
-          2. Run the downloaded '.exe' file once it has finished downloading.
+          2. Run the downloaded '.exe' file.
 
           3. Follow the setup guide to choose the destination folder, components, 
           State Menu shortcut, PATH environment, terminal emulator, and extra options.
@@ -41,6 +46,8 @@
           of the implications of each option.
 
           4. Click 'Install' and wait got the program to be set up.
+
+---
 
 ###Adding or changing repositories and pushing them to GitHub.
 
@@ -82,7 +89,7 @@
           's' to split it into smaller chunks, 'e' to manually edit the chunk, 
           and 'q' to exit.)
 
-          Option 4: git add -A or git add --all (This will stage all changes made)
+          Option 4: git add -A (This will stage all changes made)
 
           git commit -m "[insert message about your commit]"
 
@@ -94,10 +101,12 @@
 
           git remote set-url origin https://github.com/[Your Username]/[Name of Repository].git
           
-          This should change the cloned repository's URL to your repository's URL. 
+          NOTE: This should change the cloned repository's URL to your repository's URL. 
           You can use git remote -v again to check.
 
           git push -u origin master (This will push the repository to the new URL on github).
+
+---
 
 ###Deleting an existing repository.
 
@@ -111,3 +120,19 @@
 
           4. Now you can confirm that you understand the consequences of deleting 
           the repository and it will then be deleted.
+
+---
+
+###Merging files using GitHub.
+
+**If you are working with multiple people on the same repository, merging is necessary to
+avoid and conflicting changes. If the repository and its files have not been changed while
+you were working on them, then merging is not necessary."
+
+          1. Use the 'git merge' command to pull the changes to your files.
+
+          2. Now, you will have to go through all the changed files to ensure
+          that there are no conflicts between your changes and your partner's
+          changes.
+
+          3. Once this is complete you may save, add, commit, and push your work.
