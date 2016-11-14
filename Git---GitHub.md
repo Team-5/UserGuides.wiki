@@ -35,7 +35,7 @@
 
 ###Downloading git.
 
-          1. Download git from the following URL: 'https://git-scm.com'.
+          1. Download 'Git Bash' from the following URL: 'https://git-scm.com'.
 
           2. Run the downloaded '.exe' file.
 
@@ -46,6 +46,10 @@
           of the implications of each option.
 
           4. Click 'Install' and wait got the program to be set up.
+
+**Here is an image of the 'Git Bash' window.**
+
+
 
 ---
 
