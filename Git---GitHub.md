@@ -31,6 +31,9 @@
           4. Either copy the HTTPS URL for the repository, or click the "Download ZIP" 
           button.
 
+          5. enter the clone command into git bash:
+          git clone https://github.com/[Repository Owner's username]/[Name of Repository]
+
 ---
 
 ###Downloading git.
