@@ -12,7 +12,7 @@ Structured Query Language(SQL) is a language which handles databases. With the u
 *  **CREATE usage**
      * `CREATE TABLE "tablename"("Column1" "data_type", "Column2" "data-type", etc);`
 *  Between the parentheses are the columns or fields, for example: 
-     *  `"first_name" "TEXT"`
+     *  `"first_name" "TEXT"` If one wanted to create a field named "first_name" this would be the format.
      
 
 ####The delete command must have a where to tell it which rows should be deleted, where allows conditional statements to narrow the results.
