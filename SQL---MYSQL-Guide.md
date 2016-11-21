@@ -1,5 +1,5 @@
 #Structured Query Language (SQL)
-Structured Query Language(SQL) is a language which handles databases. With the use of SQL one can access rows, columns, and tables inside the database. Those are achieved through a basic command _SELECT_.
+Structured Query Language(SQL) is a language which handles databases. With the use of SQL one can access rows, columns, and tables inside the database. The command that accesses all of these elements is the _SELECT_ command.
 
 ####The operand * stands for "all", so the first example above would select everything from the database "database", the second would select every value in the "name" column.
 
@@ -11,8 +11,9 @@ Structured Query Language(SQL) is a language which handles databases. With the u
 
 *  **CREATE usage**
      * `CREATE TABLE "tablename"("Column1" "data_type", "Column2" "data-type", etc);`
-*  Between the parentheses are the columns, or fields, for example: 
+*  Between the parentheses are the columns or fields, for example: 
      *  `"first_name" "TEXT"`
+     
 
 ####The delete command must have a where to tell it which rows should be deleted, where allows conditional statements to narrow the results.
 *  **DELETE and WHERE usage**
