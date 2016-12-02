@@ -36,22 +36,6 @@
 
 ---
 
-###Downloading git.
-
-          1. Download 'Git Bash' from the following URL: 'https://git-scm.com'.
-
-          2. Run the downloaded '.exe' file.
-
-          3. Follow the setup guide to choose the destination folder, components, 
-          State Menu shortcut, PATH environment, terminal emulator, and extra options.
-
-          NOTE: It is recommended that preset options be chosen unless you are aware 
-          of the implications of each option.
-
-          4. Click 'Install' and wait got the program to be set up.
-
----
-
 ###Adding or changing repositories and pushing them to GitHub.
 
 *Make sure you have downloaded git and navigate to your project directory before using these commands.*
