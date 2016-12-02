@@ -36,7 +36,7 @@
 
 ---
 
-###Adding or changing repositories and pushing them to GitHub.
+###Adding files or changing repositories and pushing them to GitHub.
 
 *Make sure you have downloaded git and navigate to your project directory before using these commands.*
 
@@ -48,7 +48,7 @@
 
           touch README.md (This will create a README.md file)
 
-          git init (This will initial the repository)
+          git init (This will initialize the repository)
 
           git add README.md
 
@@ -64,13 +64,15 @@
 
           git push -u origin master
 
-* Commands to add changes to a repository and commit them from the Command Line.
+* Commands to add file changes to a repository and commit them from the Command Line.
 
-          Option 1: git add [File] (Stage all changes in file for the next commit.)
+          Option 1: git add [File]
 
-          Option 2: git add [Directory] (Stage all changes in directory for the next commit.)
+          Option 2: git add [Directory]
 
-          Option 3: git add -p (This is an interactive staging session that lets you choose 
+          Option 3: git add -p 
+
+          (The previous option is an interactive staging session that lets you choose 
           parts of a file to add to the next commit. Presents you with chunks of changes 
           and prompt you for a command. Use 'y' to stage the chunk, 'n' to ignore the chunk,
           's' to split it into smaller chunks, 'e' to manually edit the chunk, 
