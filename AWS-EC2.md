@@ -3,9 +3,13 @@
 ###AWS
 Amazon Web Services (AWS) is a server hosting service which users can create and run servers for Cloud based computing. To create an account follow this link: https://aws.amazon.com  If you are a student you can receive free credits for select services offered by AWS. You will be requested to enter in your billing address and credit card information.
 
-####Select the Sign In to the Console button
-####Enter Login and Password
-####Under AWS Services select EC2 (under Compute)
+###To Sign In:
+          1. Select the Sign In to the Console button
+
+          2. Enter Login and Password
+
+          3. Under AWS Services select EC2 (under Compute)
+
 
 ###To Create a New Instance:  *Select Launch Instance and follow these steps*
 
