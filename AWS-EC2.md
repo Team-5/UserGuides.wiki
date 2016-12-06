@@ -76,7 +76,7 @@ Amazon Web Services (AWS) is a server hosting service which users can create and
                                     
           1. Select Instances
 					        
-          2. Check the box of the instance you want to use
+          2. Select the box of the instance you want to use
                                                 
           3. Select Actions dropdown menu
                                                 
